@@ -17,4 +17,4 @@ jobs:
         with:
           args: '-h'
   build-push:
-    uses: reitermarkus/.github/.github/workflows/docker-build-push.yml@b86c845549771597a7e73d32eec67c54a6760f30 # main
+    uses: reitermarkus/.github/.github/workflows/docker-build-push.yml@8af2953d52e4cd351c7e1790fdee374fb31bb96a # main
